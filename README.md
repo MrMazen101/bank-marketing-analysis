@@ -4,7 +4,7 @@
 
 A bank phoned 11,162 clients to offer a term deposit, and 47% said yes. This project looks at who they were.
 
-![Dashboard](docs/dashboard.png)
+![Comparing clients by job, earlier contact, month and age](docs/demo.gif)
 
 ## Findings
 
